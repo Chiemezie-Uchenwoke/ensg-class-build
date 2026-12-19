@@ -11,7 +11,7 @@ function UsersPage() {
         <>
             <section className="bg-white py-12">
                 <Container styles="flex flex-col gap-8 items-center">
-                    <div className="flex flex-col gap-2">
+                    <div className="flex flex-col gap-2 self-start">
                         <h1 className="text-4xl font-bold">Users</h1>
                         <p>A list of users fetched from a public API</p>
                     </div>
